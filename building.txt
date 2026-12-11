@@ -1,0 +1,5 @@
+# BUILDING,buildingId,buildingName,electricityRatePerKWh,roomCount
+BUILDING,1,Leonida Bishop County Roofs,0.2,1
+
+# ROOM,roomId,roomName,currentTemperatureC,minComfortC,maxComfortC,deviceCount
+ROOM,1,Special GR,22,25,29,2
